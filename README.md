@@ -1,36 +1,46 @@
 # Md Sekendar Ali
 
-**Software Developer** | AynSoft | Sylhet, Bangladesh
+**Software Developer · AynSoft · Sylhet, Bangladesh**
 
-I build the software a business runs on: billing, stock, reports and records, from the database to the screen the staff use each day.
+I build desktop software for teams that manage billing, inventory, reporting, and day-to-day records.
 
-## Main project: DCMS
+[Portfolio](https://mdsekendarali.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/md-sekendar-ali-709112456/) · [Discuss a project](mailto:aynsoftltd@gmail.com)
 
-[![DCMS, Diagnostic Center Management System](https://raw.githubusercontent.com/md-sekendar-ali/dcms-showcase/main/images/dcms-banner.png)](https://github.com/md-sekendar-ali/dcms-showcase)
+## Featured work
 
-DCMS is ready-made Windows software for diagnostic centres. It follows a patient from registration to the delivered report, and the money from the first bill to the end of the shift. Billing, reports and cash work without the internet.
+### DCMS — Diagnostic Center Management System
 
-I designed and developed the whole system. The source code is private, and the [DCMS showcase](https://github.com/md-sekendar-ali/dcms-showcase) has its real screens and prints.
+![DCMS product banner for AynSoft](https://github.com/md-sekendar-ali/dcms-showcase/raw/main/images/dcms-banner.png)
 
-## What I build
+**Ready for purchase · Windows desktop**
 
-- Windows desktop software for billing, stock, accounts and records
-- Automation for invoices, reports and Excel files
-- Websites in English or Bangla
-- New features and fixes for software a business already uses
+DCMS connects the front desk, lab reporting, and end-of-shift cash reconciliation. It covers patient registration, invoicing and payments, report delivery, and inventory.
 
-## Tools
+[Explore the DCMS showcase](https://github.com/md-sekendar-ali/dcms-showcase) · [View the demo dashboard](https://github.com/md-sekendar-ali/dcms-showcase/blob/main/images/dashboard.webp)
 
-Python, Qt (PySide6), MySQL, SQLAlchemy, ReportLab, HTML, CSS, JavaScript, Git
+### Personal portfolio website
 
-## In design now
+**Live**
 
-- Sales and invoice automation
-- Pharmacy management
+A bilingual portfolio featuring my software projects and services.
+
+[Visit my portfolio](https://mdsekendarali.pages.dev/)
+
+### In design
+
+- **Sales and Invoice Automation**
+- **Pharmacy Management**
+
+## How I can help
+
+- Build a desktop application for a billing, reporting, inventory, or record-keeping workflow.
+- Automate invoices, recurring reports, and spreadsheet-based tasks.
+- Add or improve a feature in an existing desktop application.
+
+For custom projects, I agree on the target operating systems and how the work will be tested before development.
+
+**Tools:** Python, PySide6, MySQL, SQLAlchemy, ReportLab, HTML, CSS, JavaScript, Git.
 
 ## Contact
 
-- Portfolio: [mdsekendarali.pages.dev](https://mdsekendarali.pages.dev)
-- LinkedIn: [Md Sekendar Ali](https://www.linkedin.com/in/md-sekendar-ali-709112456/)
-- Email: aynsoftltd@gmail.com
-- WhatsApp: [+880 1879-156945](https://wa.me/8801879156945)
+For a DCMS demo or custom software inquiry, email [aynsoftltd@gmail.com](mailto:aynsoftltd@gmail.com). Share the workflow you want to improve and the systems your team uses today.
